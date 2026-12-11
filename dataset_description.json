@@ -1,0 +1,27 @@
+{
+  "Name": "WBCIC-SHU Motor Imagery Dataset",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Yang, Banghua",
+    "Rong, Fenqi"
+  ],
+  "Acknowledgements": "We thank Daniel Myklody for general guidance and help in setting up the recording site.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-025-04826-y",
+    "https://doi.org/10.25452/figshare.plus.22671172.v5"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.25452/figshare.plus.22671172.v5",
+      "URL": "https://doi.org/10.25452/figshare.plus.22671172.v5",
+      "Version": "5"
+    }
+  ],
+  "EthicsApprovals": [
+    "The study receives approval from the Tsinghua University Medical Ethics Committee (approval number: 20190002) and adhered to the Declaration of Helsinki principles."
+  ],
+  "HowToAcknowledge": "Please cite Yang, B., Rong, F., Xie, Y., Li, D., Zhang, J., Li, F., Shi, G., & Gao, X. (2025). A multi-day and high-quality EEG dataset for motor imagery brain-computer interface. Scientific Data, 12, 488 (https://doi.org/10.1038/s41597-025-04826-y) and the Figshare+ release (https://doi.org/10.25452/figshare.plus.22671172.v5).",
+  "Version": "1.0.0"
+}

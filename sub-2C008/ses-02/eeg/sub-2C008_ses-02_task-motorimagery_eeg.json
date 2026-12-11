@@ -1,0 +1,18 @@
+{
+  "TaskName": "motorimagery",
+  "TaskDescription": "Two-class motor imagery (left hand-grasping, right hand-grasping)",
+  "Manufacturer": "Neuracle",
+  "ManufacturersModelName": "NeuSen W 64-channel wireless EEG system",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "EEGReference": "CPz",
+  "EEGGround": "AFz",
+  "EEGPlacementScheme": "10-20",
+  "RecordingType": "continuous",
+  "RecordingDuration": 2192.0,
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 59,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 1,
+  "MISCChannelCount": 0
+}

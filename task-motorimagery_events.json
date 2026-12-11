@@ -1,0 +1,25 @@
+{
+  "onset": {
+    "Description": "Event onset relative to start of continuous data.bdf recording (extracted from paired Neuracle evt.bdf)",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of motor imagery task epoch (4 s for motor imagery cues 1, 2, 3 per Yang et al. 2025; 0 s for instantaneous markers)",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Motor imagery class label documented in Yang et al. (2025, Scientific Data 12:488), or raw trigger_<code> where not documented upstream",
+    "Levels": {
+      "left_hand_grasping": "Left hand-grasping motor imagery trial cue (trigger code 1)",
+      "right_hand_grasping": "Right hand-grasping motor imagery trial cue (trigger code 2)",
+      "foot_hooking": "Dual foot-hooking motor imagery trial cue in 3C cohort (trigger code 3)",
+      "trigger_7": "not documented upstream",
+      "trigger_8": "not documented upstream",
+      "trigger_9": "not documented upstream",
+      "trigger_255": "not documented upstream"
+    }
+  },
+  "value": {
+    "Description": "Raw trigger code recorded in the paired Neuracle evt.bdf BDF Annotations channel (codes other than 1, 2, 3 are not documented upstream)"
+  }
+}

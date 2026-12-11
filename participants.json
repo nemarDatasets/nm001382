@@ -1,0 +1,27 @@
+{
+  "sex": {
+    "Description": "Sex of the participant",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "age": {
+    "Description": "Age of the participant",
+    "Units": "years"
+  },
+  "handedness": {
+    "Description": "Self-reported handedness",
+    "Levels": {
+      "R": "right",
+      "L": "left"
+    }
+  },
+  "paradigm_cohort": {
+    "Description": "Experimental paradigm cohort within WBCIC-SHU",
+    "Levels": {
+      "2C": "Two-class motor imagery cohort (51 participants: left hand-grasping vs. right hand-grasping)",
+      "3C": "Three-class motor imagery cohort (11 participants: left hand-grasping, right hand-grasping, foot-hooking)"
+    }
+  }
+}
