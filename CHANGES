@@ -1,0 +1,2 @@
+1.0.0 2026-12-11
+  - Initial BIDS conversion of 186 continuous 64-channel Neuracle BDF recordings across 62 participants (51 2C + 11 3C) and paired evt.bdf trigger annotations from Figshare+ 10.25452/figshare.plus.22671172.v5.

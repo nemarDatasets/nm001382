@@ -1,0 +1,65 @@
+name	type	units	sampling_frequency	description	status
+Fpz	EEG	uV	1000	Scalp EEG electrode (Fpz, Neuracle 64-channel cap)	good
+Fp1	EEG	uV	1000	Scalp EEG electrode (Fp1, Neuracle 64-channel cap)	good
+Fp2	EEG	uV	1000	Scalp EEG electrode (Fp2, Neuracle 64-channel cap)	good
+AF3	EEG	uV	1000	Scalp EEG electrode (AF3, Neuracle 64-channel cap)	good
+AF4	EEG	uV	1000	Scalp EEG electrode (AF4, Neuracle 64-channel cap)	good
+AF7	EEG	uV	1000	Scalp EEG electrode (AF7, Neuracle 64-channel cap)	good
+AF8	EEG	uV	1000	Scalp EEG electrode (AF8, Neuracle 64-channel cap)	good
+Fz	EEG	uV	1000	Scalp EEG electrode (Fz, Neuracle 64-channel cap)	good
+F1	EEG	uV	1000	Scalp EEG electrode (F1, Neuracle 64-channel cap)	good
+F2	EEG	uV	1000	Scalp EEG electrode (F2, Neuracle 64-channel cap)	good
+F3	EEG	uV	1000	Scalp EEG electrode (F3, Neuracle 64-channel cap)	good
+F4	EEG	uV	1000	Scalp EEG electrode (F4, Neuracle 64-channel cap)	good
+F5	EEG	uV	1000	Scalp EEG electrode (F5, Neuracle 64-channel cap)	good
+F6	EEG	uV	1000	Scalp EEG electrode (F6, Neuracle 64-channel cap)	good
+F7	EEG	uV	1000	Scalp EEG electrode (F7, Neuracle 64-channel cap)	good
+F8	EEG	uV	1000	Scalp EEG electrode (F8, Neuracle 64-channel cap)	good
+FCz	EEG	uV	1000	Scalp EEG electrode (FCz, Neuracle 64-channel cap)	good
+FC1	EEG	uV	1000	Scalp EEG electrode (FC1, Neuracle 64-channel cap)	good
+FC2	EEG	uV	1000	Scalp EEG electrode (FC2, Neuracle 64-channel cap)	good
+FC3	EEG	uV	1000	Scalp EEG electrode (FC3, Neuracle 64-channel cap)	good
+FC4	EEG	uV	1000	Scalp EEG electrode (FC4, Neuracle 64-channel cap)	good
+FC5	EEG	uV	1000	Scalp EEG electrode (FC5, Neuracle 64-channel cap)	good
+FC6	EEG	uV	1000	Scalp EEG electrode (FC6, Neuracle 64-channel cap)	good
+FT7	EEG	uV	1000	Scalp EEG electrode (FT7, Neuracle 64-channel cap)	good
+FT8	EEG	uV	1000	Scalp EEG electrode (FT8, Neuracle 64-channel cap)	good
+Cz	EEG	uV	1000	Scalp EEG electrode (Cz, Neuracle 64-channel cap)	good
+C1	EEG	uV	1000	Scalp EEG electrode (C1, Neuracle 64-channel cap)	good
+C2	EEG	uV	1000	Scalp EEG electrode (C2, Neuracle 64-channel cap)	good
+C3	EEG	uV	1000	Scalp EEG electrode (C3, Neuracle 64-channel cap)	good
+C4	EEG	uV	1000	Scalp EEG electrode (C4, Neuracle 64-channel cap)	good
+C5	EEG	uV	1000	Scalp EEG electrode (C5, Neuracle 64-channel cap)	good
+C6	EEG	uV	1000	Scalp EEG electrode (C6, Neuracle 64-channel cap)	good
+T7	EEG	uV	1000	Scalp EEG electrode (T7, Neuracle 64-channel cap)	good
+T8	EEG	uV	1000	Scalp EEG electrode (T8, Neuracle 64-channel cap)	good
+CP1	EEG	uV	1000	Scalp EEG electrode (CP1, Neuracle 64-channel cap)	good
+CP2	EEG	uV	1000	Scalp EEG electrode (CP2, Neuracle 64-channel cap)	good
+CP3	EEG	uV	1000	Scalp EEG electrode (CP3, Neuracle 64-channel cap)	good
+CP4	EEG	uV	1000	Scalp EEG electrode (CP4, Neuracle 64-channel cap)	good
+CP5	EEG	uV	1000	Scalp EEG electrode (CP5, Neuracle 64-channel cap)	good
+CP6	EEG	uV	1000	Scalp EEG electrode (CP6, Neuracle 64-channel cap)	good
+TP7	EEG	uV	1000	Scalp EEG electrode (TP7, Neuracle 64-channel cap)	good
+TP8	EEG	uV	1000	Scalp EEG electrode (TP8, Neuracle 64-channel cap)	good
+Pz	EEG	uV	1000	Scalp EEG electrode (Pz, Neuracle 64-channel cap)	good
+P3	EEG	uV	1000	Scalp EEG electrode (P3, Neuracle 64-channel cap)	good
+P4	EEG	uV	1000	Scalp EEG electrode (P4, Neuracle 64-channel cap)	good
+P5	EEG	uV	1000	Scalp EEG electrode (P5, Neuracle 64-channel cap)	good
+P6	EEG	uV	1000	Scalp EEG electrode (P6, Neuracle 64-channel cap)	good
+P7	EEG	uV	1000	Scalp EEG electrode (P7, Neuracle 64-channel cap)	good
+P8	EEG	uV	1000	Scalp EEG electrode (P8, Neuracle 64-channel cap)	good
+POz	EEG	uV	1000	Scalp EEG electrode (POz, Neuracle 64-channel cap)	good
+PO3	EEG	uV	1000	Scalp EEG electrode (PO3, Neuracle 64-channel cap)	good
+PO4	EEG	uV	1000	Scalp EEG electrode (PO4, Neuracle 64-channel cap)	good
+PO5	EEG	uV	1000	Scalp EEG electrode (PO5, Neuracle 64-channel cap)	good
+PO6	EEG	uV	1000	Scalp EEG electrode (PO6, Neuracle 64-channel cap)	good
+PO7	EEG	uV	1000	Scalp EEG electrode (PO7, Neuracle 64-channel cap)	good
+PO8	EEG	uV	1000	Scalp EEG electrode (PO8, Neuracle 64-channel cap)	good
+Oz	EEG	uV	1000	Scalp EEG electrode (Oz, Neuracle 64-channel cap)	good
+O1	EEG	uV	1000	Scalp EEG electrode (O1, Neuracle 64-channel cap)	good
+O2	EEG	uV	1000	Scalp EEG electrode (O2, Neuracle 64-channel cap)	good
+ECG	ECG	uV	1000	Electrocardiogram channel (ECG)	good
+HEOR	EOG	uV	1000	Electrooculogram electrode (HEOR)	good
+HEOL	EOG	uV	1000	Electrooculogram electrode (HEOL)	good
+VEOU	EOG	uV	1000	Electrooculogram electrode (VEOU)	good
+VEOL	EOG	uV	1000	Electrooculogram electrode (VEOL)	good
