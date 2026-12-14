@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "WBCIC-SHU Motor Imagery Dataset",
-  "description": "This dataset contains continuous 64-channel EEG recordings from 62 healthy adult participants performing motor imagery across three sessions on different days (186 recordings). It comprises a two-class cohort (51 participants; left vs. right hand-grasping imagery) and a three-class cohort (11 participants; adding dual foot-hooking imagery), derived from the 2019 World Robot Conference BCI Robot Contest benchmark. Upstream materials give inconsistent two-class participant counts (52 in participants_2C.tsv, 53 in the archive README); this conversion follows the 51 participants present in the source data and in Yang et al. (2025). Recordings are provided in BIDS raw format with trigger events and participant demographics, intended for motor imagery brain-computer interface research. Dataset creators follow the upstream Figshare+ registration (Yang and Rong); the companion Scientific Data article additionally lists Yunlong Xie, Du Li, Jiayang Zhang, Fu Li, Guangming Shi, and Xiaorong Gao as authors.",
-  "methods_description": "EEG was recorded at 1,000 Hz with a 64-channel Neuracle system (59 scalp EEG channels, 4 EOG channels, 1 ECG channel). Participants performed motor imagery of hand-grasping (left/right) and, in the three-class cohort, dual foot-hooking across 3 sessions. The study was approved by the Tsinghua University Medical Ethics Committee.",
+  "description": "Continuous 64-channel EEG recordings from 62 healthy adults performing motor imagery across three sessions on different days. One sub-cohort (51 participants) performed two-class imagery (left vs. right hand-grasping) and a second (11 participants) performed three-class imagery (adding dual foot-hooking). The dataset derives from the 2019 World Robot Conference Contest BCI Robot Contest motor imagery benchmark and is intended for brain-computer interface research. Dataset creators registered for the source release are Yang and Rong; the companion Scientific Data article (Yang et al., 2025) lists additional co-authors.",
+  "methods_description": "EEG was recorded at 1,000 Hz with a 64-channel Neuracle system: 59 scalp EEG channels, 4 EOG channels and 1 ECG channel. Each participant completed 3 sessions on different days. Trigger events were converted to BIDS events files, and BDF headers were scrubbed of identifying information.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,20 +20,19 @@
       "term": "motor imagery"
     },
     {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "multi-day recordings"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "multi-day recording"
+    },
+    {
+      "term": "hand grasping"
+    },
+    {
+      "term": "foot hooking"
     }
   ],
   "related_identifiers": [
@@ -71,7 +70,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "dbdb62a72d0be05bef86e606ce0d72f169424fa08416b592ca3be2d76914738c"
+  "source_hash": "e82cb4036363250dc67ee186776da00a6b37bd3a9c5a1b4877fde77297156222"
 }
